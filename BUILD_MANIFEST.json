@@ -1,0 +1,11 @@
+{
+  "node": "c25-os25",
+  "repo": "Constellation25/c25-os25",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/c25-os25_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 2,
+  "ts": "2026-12-16T12:58:17Z"
+}
