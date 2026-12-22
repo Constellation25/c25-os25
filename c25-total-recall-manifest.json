@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/c25-os25",
+  "stack": [
+    ".json(4)",
+    "no_ext(3)",
+    ".html(3)",
+    ".sh(2)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `Constellation25/c25-os25` \u2022 License: `Apache-2.0",
+  "file_count": 19,
+  "gh_pages_url": "https://constellation25.github.io/c25-os25/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-os25/README.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/Analysis_of_the_Constellation25_Gamma_End-to-End_U.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/CONSTELLATION25_GAMMA_End-to-End_User_Flow (1).md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/CONSTELLATION25_GAMMA_End-to-End_User_Flow.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/EVIDENCE_INDEX.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/INSTALL (1).md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/INSTALL (2).md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/INSTALL.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/MyBuyo\u2122_Biometric_Payment_Gateway_Pilot_Proposal__.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/downloads/README.md"
+  ],
+  "synced_at": "2026-12-21T21:13:26.068041"
+}
